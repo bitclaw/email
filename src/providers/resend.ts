@@ -1,8 +1,8 @@
-import { EMAIL_ERROR_CODES } from '../errors';
-import type { Result } from '../result';
-import { err, ok } from '../result';
-import type { SendEmailOptions, SendEmailResult } from '../types';
-import { BaseEmailProvider } from './base';
+import { EMAIL_ERROR_CODES } from '../errors.js';
+import type { Result } from '../result.js';
+import { err, ok } from '../result.js';
+import type { SendEmailOptions, SendEmailResult } from '../types.js';
+import { BaseEmailProvider } from './base.js';
 
 export class ResendProvider extends BaseEmailProvider {
   private client: import('resend').Resend | null = null;

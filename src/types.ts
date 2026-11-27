@@ -1,5 +1,5 @@
 import type { ReactElement } from 'react';
-import type { Result } from './result';
+import type { Result } from './result.js';
 
 export type EmailProviderType = 'resend' | 'smtp';
 

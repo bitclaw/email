@@ -1,5 +1,5 @@
 import { afterEach, beforeEach, describe, expect, it } from 'bun:test';
-import { SmtpProvider } from './smtp';
+import { SmtpProvider } from './smtp.js';
 
 const MAILPIT_API = 'http://localhost:8025/api/v1';
 

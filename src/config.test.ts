@@ -1,5 +1,5 @@
 import { afterEach, beforeEach, describe, expect, it } from 'bun:test';
-import { createEmailConfigFromEnv, createMailpitConfig } from './config';
+import { createEmailConfigFromEnv, createMailpitConfig } from './config.js';
 
 describe('createEmailConfigFromEnv', () => {
   const originalEnv = { ...process.env };

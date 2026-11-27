@@ -1,4 +1,4 @@
-import type { EmailConfig } from './types';
+import type { EmailConfig } from './types.js';
 
 export const createEmailConfigFromEnv = (): EmailConfig => {
   const raw = process.env.EMAIL_PROVIDER || 'resend';

@@ -1,13 +1,13 @@
 // Provider factory
 // Config helpers
-export { createEmailConfigFromEnv, createMailpitConfig } from './config';
+export { createEmailConfigFromEnv, createMailpitConfig } from './config.js';
 // Error codes
-export { EMAIL_ERROR_CODES } from './errors';
-export { BaseEmailProvider, createEmailProvider } from './providers/base';
+export { EMAIL_ERROR_CODES } from './errors.js';
+export { BaseEmailProvider, createEmailProvider } from './providers/base.js';
 // Provider classes
-export { ResendProvider } from './providers/resend';
-export { SmtpProvider } from './providers/smtp';
+export { ResendProvider } from './providers/resend.js';
+export { SmtpProvider } from './providers/smtp.js';
 // Render
-export { renderReactEmail } from './render';
+export { renderReactEmail } from './render.js';
 // Result utilities
-export { err, isErr, isOk, ok } from './result';
+export { err, isErr, isOk, ok } from './result.js';

@@ -1,6 +1,6 @@
-import { EMAIL_ERROR_CODES } from '../errors';
-import { err, ok } from '../result';
-import { BaseEmailProvider } from './base';
+import { EMAIL_ERROR_CODES } from '../errors.js';
+import { err, ok } from '../result.js';
+import { BaseEmailProvider } from './base.js';
 export class ResendProvider extends BaseEmailProvider {
     client = null;
     async getClient() {

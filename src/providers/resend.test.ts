@@ -13,7 +13,7 @@ mock.module('resend', () => ({
   }
 }));
 
-import { ResendProvider } from './resend';
+import { ResendProvider } from './resend.js';
 
 describe('ResendProvider', () => {
   beforeEach(() => {

@@ -9,7 +9,7 @@ mock.module('@react-email/render', () => ({
   }
 }));
 
-import { renderReactEmail } from './render';
+import { renderReactEmail } from './render.js';
 
 describe('renderReactEmail', () => {
   it('should render both HTML and text', async () => {

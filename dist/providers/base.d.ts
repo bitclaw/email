@@ -1,5 +1,5 @@
-import type { Result } from '../result';
-import type { EmailConfig, EmailProvider, SendEmailOptions, SendEmailResult } from '../types';
+import type { Result } from '../result.js';
+import type { EmailConfig, EmailProvider, SendEmailOptions, SendEmailResult } from '../types.js';
 export type ResolvedEmailContent = {
     html: string;
     text?: string;

@@ -1,13 +1,13 @@
-import { EMAIL_ERROR_CODES } from '../errors';
-import { renderReactEmail } from '../render';
-import type { Result } from '../result';
-import { err, ok } from '../result';
+import { EMAIL_ERROR_CODES } from '../errors.js';
+import { renderReactEmail } from '../render.js';
+import type { Result } from '../result.js';
+import { err, ok } from '../result.js';
 import type {
   EmailConfig,
   EmailProvider,
   SendEmailOptions,
   SendEmailResult
-} from '../types';
+} from '../types.js';
 
 export type ResolvedEmailContent = {
   html: string;
@@ -59,11 +59,11 @@ export const createEmailProvider = async (
 
   switch (config.provider) {
     case 'resend': {
-      const { ResendProvider } = await import('./resend');
+      const { ResendProvider } = await import('./resend.js');
       return ok(new ResendProvider(config));
     }
     case 'smtp': {
-      const { SmtpProvider } = await import('./smtp');
+      const { SmtpProvider } = await import('./smtp.js');
       return ok(new SmtpProvider(config));
     }
     default:

@@ -14,7 +14,7 @@ mock.module('nodemailer', () => ({
   createTransport: () => ({ sendMail: mockSendMail })
 }));
 
-import { SmtpProvider } from './smtp';
+import { SmtpProvider } from './smtp.js';
 
 const smtpConfig = {
   provider: 'smtp' as const,

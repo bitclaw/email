@@ -1,6 +1,6 @@
-import { EMAIL_ERROR_CODES } from '../errors';
-import { renderReactEmail } from '../render';
-import { err, ok } from '../result';
+import { EMAIL_ERROR_CODES } from '../errors.js';
+import { renderReactEmail } from '../render.js';
+import { err, ok } from '../result.js';
 export class BaseEmailProvider {
     config;
     constructor(config) {
@@ -26,11 +26,11 @@ export const createEmailProvider = async (options) => {
     const { config } = options;
     switch (config.provider) {
         case 'resend': {
-            const { ResendProvider } = await import('./resend');
+            const { ResendProvider } = await import('./resend.js');
             return ok(new ResendProvider(config));
         }
         case 'smtp': {
-            const { SmtpProvider } = await import('./smtp');
+            const { SmtpProvider } = await import('./smtp.js');
             return ok(new SmtpProvider(config));
         }
         default:
